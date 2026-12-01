@@ -1,5 +1,5 @@
 class Scout < Formula
-  desc "CLI for Brave Search, page fetching, and GitHub exploration"
+  desc "Search with Parallel or Brave, fetch pages, and explore GitHub"
   homepage "https://github.com/thkt/scout"
   version "2.10.0"
   license "MIT"
