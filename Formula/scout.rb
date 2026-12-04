@@ -1,28 +1,28 @@
 class Scout < Formula
   desc "Search with Parallel or Brave, fetch pages, and explore GitHub"
   homepage "https://github.com/thkt/scout"
-  version "3.0.2"
+  version "3.0.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thkt/scout/releases/download/v3.0.2/scout-aarch64-apple-darwin.tar.gz"
-      sha256 "822754e391a1a0065fcf855c41fd23d4ff4af658aa5b017f3a88e670fe2461c3"
+      url "https://github.com/thkt/scout/releases/download/v3.0.3/scout-aarch64-apple-darwin.tar.gz"
+      sha256 "bfb30fdf23d1d4c4f5da199d64ab5eb25eb9741e21d412bf629590a491b95ed1"
     end
     on_intel do
-      url "https://github.com/thkt/scout/releases/download/v3.0.2/scout-x86_64-apple-darwin.tar.gz"
-      sha256 "6f4d6605ac7136d11517d92ffd3c35392c53618bd313daf9d719ad0319d8ccac"
+      url "https://github.com/thkt/scout/releases/download/v3.0.3/scout-x86_64-apple-darwin.tar.gz"
+      sha256 "495054fcc319ac3dd0e891faf93103789a29245bdc10e0dc1c24d2030407c1a1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thkt/scout/releases/download/v3.0.2/scout-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c6cadf25deb021aeeff19935fa96be56f654a0ac119d7113e5145baf59dc258b"
+      url "https://github.com/thkt/scout/releases/download/v3.0.3/scout-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d0b18acddb24ffae16e0b7260091b9fffff6585c36aff1c0b28f106d9c8e734e"
     end
     on_intel do
-      url "https://github.com/thkt/scout/releases/download/v3.0.2/scout-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "78e2b6296e9983fdc0235fca9b18211a2c623d057e82b687fb560f84d6a3263e"
+      url "https://github.com/thkt/scout/releases/download/v3.0.3/scout-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5a82b0f40e2a4c5c7fde72bc98958f796b3d1400f3cb7b8def8dd4bc18baca2f"
     end
   end
 
