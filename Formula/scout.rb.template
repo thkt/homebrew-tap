@@ -1,5 +1,5 @@
 class Scout < Formula
-  desc "Search with Parallel or Brave and fetch pages as Markdown"
+  desc "Search with Parallel and fetch pages as Markdown"
   homepage "https://github.com/thkt/scout"
   version "__VERSION__"
   license "MIT"
