@@ -1,13 +1,13 @@
 class Recall < Formula
   desc "Search past Claude Code and Codex sessions with semantic search"
   homepage "https://github.com/thkt/recall"
-  version "0.29.0"
+  version "0.30.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thkt/recall/releases/download/v0.29.0/recall-aarch64-apple-darwin.tar.gz"
-      sha256 "ef1e2a1b69ed049b95c43d32047768529cef95afffad8c38fb3f34216c9b9a18"
+      url "https://github.com/thkt/recall/releases/download/v0.30.0/recall-aarch64-apple-darwin.tar.gz"
+      sha256 "dfb75869d7d064e70a279f49a2945e2850445a55c1efb058a80b0b9ad3d11d85"
     end
   end
 
