@@ -1,28 +1,28 @@
 class Scout < Formula
   desc "Search with Parallel and fetch pages as Markdown"
   homepage "https://github.com/thkt/scout"
-  version "6.0.0"
+  version "6.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thkt/scout/releases/download/v6.0.0/scout-aarch64-apple-darwin.tar.gz"
-      sha256 "5b07bf758f0bf34ebcb93c649590aa96c0c571757287a9b85aac3aa0f77ac1d2"
+      url "https://github.com/thkt/scout/releases/download/v6.1.0/scout-aarch64-apple-darwin.tar.gz"
+      sha256 "bb9923442c3bcd128ed1000eb9912063b77958234165b763b25f345d1882822b"
     end
     on_intel do
-      url "https://github.com/thkt/scout/releases/download/v6.0.0/scout-x86_64-apple-darwin.tar.gz"
-      sha256 "33f2bb66e28376c749e5ffeed18d3cd27eb9b91391c60e260ab224e5b8b642ca"
+      url "https://github.com/thkt/scout/releases/download/v6.1.0/scout-x86_64-apple-darwin.tar.gz"
+      sha256 "b6ac2029b5a91f05efe4e00dea8ec215ab502d2056b8cd4b47e454e50c0179d4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thkt/scout/releases/download/v6.0.0/scout-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8fc1275468ed50eb39ec84621825a1c1ed630d7181defafb855058ae6e50ace0"
+      url "https://github.com/thkt/scout/releases/download/v6.1.0/scout-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "82caddf178fc9f3c007837993aa68d4afb94a4ada7a1257dfe755a039e25c9bb"
     end
     on_intel do
-      url "https://github.com/thkt/scout/releases/download/v6.0.0/scout-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "179ef75f67f34e04cbd3b94a3af0b3b865852ee007b9dddaff82df1f46f777e0"
+      url "https://github.com/thkt/scout/releases/download/v6.1.0/scout-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "18c07bdb3a58a7eaa4a712d6881347f6e3f4fce8112a56eada98d9831f29884c"
     end
   end
 
